@@ -9,7 +9,7 @@ An **18+ collaborative horror environment and fanfiction project** set aboard th
 - Fork it when you want.
 ## What is this project?
 
-Nautiloid-Project encompasses the construction of Nautiloid environment and an ongoing, adult-oriented horror fanfiction developed around it. The story follows events aboard the Emperor's nautiloid, from its departure to the crash that sets the events of *Baldur's Gate 3* in motion.
+Nautiloid-Project encompasses the construction of a nautiloid environment and an ongoing, adult-oriented horror fanfiction developed around it. The story follows events aboard the Emperor's nautiloid, from its departure to the crash that sets the events of *Baldur's Gate 3* in motion.
 In this version, the vessel serves as a mobile test bed for Gortash's prototype machinery and a support ship for the wider flotilla tasked with retrieving the Astral Prism. Operating under Gortash's remote orders, it carries a mixed crew of illithids and independent humanoid personnel.
 
 The project combines a central narrative developed by a core team with a shared environment in which other writers can create characters, explore relationships, develop side stories, and add events of their own.
