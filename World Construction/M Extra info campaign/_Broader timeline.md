@@ -80,7 +80,7 @@ The Shadow Weave was an alternative magical conduit created and maintained by Sh
 - Gortash and the Dark Urge [steal the Crown of Karsus](<Lore Gortash#^helsik05>>) and a [tome](<Lore Gortash#^steal-crown>) detailing the accelerated Grand Design from Mephistopheles.
 - They return to Moonrise Towers, keeping their identities concealed from Ketheric's followers, just as Ketheric's cultists conceal their true allegiance to Myrkul.
 - 1491: The Chosen launch an [assault on the illithid colony](<Lore Gortash#^durge-betrayed0>). During the raid, the Dark Urge [places the Crown](<Lore Gortash#^elder-story1>) of Karsus upon the elder brain.
-  During the assault, Orin isolates the Dark Urge, [[Lore Gortash#^durge-betrayed1|stabs them in the head]] and implants an illithid tadpole, making them the [[Lore Gortash#^durge-tadpole|first True Soul]].
+  Orin isolates the Dark Urge, [[Lore Gortash#^durge-betrayed1|stabs them in the head]] and implants an illithid tadpole, making them the [[Lore Gortash#^durge-tadpole|first True Soul]].
 - Orin proclaims herself the new Chosen of Bhaal.
 - [[Lore Gortash#### Shield Steward Interrogation Log|Gortash captures the Emperor]] and sends it back to the Elder Brain beneath Moonrise Towers, now under his control.
 # 1492
@@ -100,9 +100,9 @@ The events of *Baldur's Gate: Descent into Avernus*, including Elturel's fall in
 
 - Guild Bursar Uktar launders money intended to finance Gortash's political campaign.
 - Isobel is brought back to life by the Dead Three.
-- The Elder Brain begins sending the Chosen [[Lore Gortash#^gordream|dreams]] concerning the Astral Prism.
-- Gortash investigates the Astral Prism and discovers that it is in [[Lore Gortash#^mission0|Vlaakith's possession]] .
-- Gortash orders Ketheric to recover the Astral Prism.
+- The elder brain sent Gortash a [dream](<Lore Gortash#^mission0>) concerning the Astral Prism as an artefact able to project a field that disrupts illithid psionics.
+- Gortash investigates the Astral Prism records and discovers that it is in [[Lore Gortash#^mission0|Vlaakith's possession]].
+- Gortash orders Ketheric to steal the Astral Prism from Vlaakith.
 - Gortash instructs Ketheric to dispatch a nautiloid [[Lore Gortash#^mission0A|piloted by the Emperor]].
 - Magthew Budj arranges for the [[Lore Gortash#^durge-ship|Dark Urge]] to be aboard the nautiloid as well.
 - The [Sharrans](<Act 3.xxx Viconia# Viconia>) make preparations for the [[Lore Gortash### Viconia - mission|theft]] of the Astral Prism.
@@ -113,33 +113,40 @@ The events of *Baldur's Gate: Descent into Avernus*, including Elturel's fall in
 - First Druid Halsin is captured by goblins.
 ## Nautiloid events
 
+Canon/fic detailed here: [[P3-EmperorTimeline]]
+◈ is speculative timeline events + fullfic scenes
+
 - [[S_045]] Nautiloid picks up Shadowheart & the Prism from the Astral Plane.
-- [[S_055]] The elder brain lets the Emperor [[Lore Gortash#^Act3-sewers|slip its leash]]
-- [[S_058]] The Emperor [[Lore Gortash#^empyleash|investigates]] the return of its free will and [[Lore Gortash#^orphyprison|discovers]] Orpheus within the Astral Prism.
-- [[S_054]] The illithid crew grows wary of the one [[Lore Gortash#^caution|disconnected]] from the hive mind. 
-- [[S_062]] The Emperor [[Lore Gortash#^empyfree|subdued]] Orpheus.
-- [[S_051]] The Emperor begins to plot against the Chosen from within the Prism, and seeks allies in the outer world.
-- [[S_059]]  [[A1.015 Camp dialogues# Camp Dialogue|Shadowheart is tadpoled ('Beautiful weapon')]]
-- [[S_065]] Gith patrol chase the nautiloid.
-- [[S_056]] Nautiloid picks up Lae'zel in the Astral Plane
-
-- [[S_066]] Nautiloid plane shifts back to material Plane, believing to escape the Gith 
-- [[S_057]] Abducts Gale nearby Waterdeep and Astarion at Baldur's Gate.
-- [[S_067]] Lae'zel and the avatar [[IntroCine## Opening|are tadpoled]] in the official trailer serving as intro [[IntroCine|cinematic]]
-
-- 2 illithids are seen dead
-- [[S_068]] Nautiloid reaches Yartar and the Tadpoler abducts more people
-- [[S_069]] Gith assault
-- [[S_063]] Nautiloid plane shifts a wintry region.
-
-- [[S_070]] Nautiloid plane shift again, in Avernus  
-- [[S_060]] Abducts Karlach and Wyll.
-
--  [[S_061]] The Emperor talks to 'its chosen' aboard before the crash
--  [[S_072]] The Gith's dragons critically damaged the nautiloid
+- [[S_087]] Astral Prism is brought to the Helm.
+- [[S_058]] The Emperor manages to keep the Prism with it.
+- [[S_062]] The Emperor investigates and discovers Orpheus.
 ---
-- The avatar got the Nautiloid plane shift again, in the Material Plane, at the Ravaged Beach (along the River Chionthar roughly between Baldur's Gate and Elturel).
+- [[S_054]] The illithid crew grows wary. 
+- [[S_055]] The Emperor stole a [[L_06 Nursery## OI_14 Supreme Tadpole|Supreme Tadpole]]. 
+◈ [[S_051]] The Emperor prepares for the fight within the Prism
+---
+- [[S_053]] The Emperor subdued Orpheus.
+- [[S_052]] The Emperor seeks allies in the outer world.
+- [[S_015]]  Shart is tadpoled and secured with the artefact in a special birthpod
+◈ [[S_059]] Interro
+◈ [[S_050]] rescued
+◈ [[S_056]] Lae'zel boards the ship while still in the Astral Plane.
 
+---
+- [[S_057]] Abducts Gale nearby Waterdeep and Astarion at Baldur's Gate.
+---
+- [[S_067]] CineP1 (start): Lae'zel and the avatar [[IntroCine## Opening|are tadpoled]] in the official trailer serving as intro [[IntroCine|cinematic]]
+- [[S_088]] CineP2: Corridor: 2 illithids are seen dead
+◈  [[S_061]] The Emperor talks to 'its chosen' aboard before the crash
+◈ [[S_083]] Fire Levit
+- [[S_068]] CineP3: Nautiloid reaches Yartar and the Tadpoler abducts more people.
+- [[S_069]] CineP4: Gith chase the nautiloid.
+- [[S_063]] CineP5: Nautiloid plane shifts a wintry region.
+- [[S_070]] CineP6 (end): Nautiloid plane shift again, in Avernus. 
+- [[S_060]] Abducts Karlach and Wyll.
+---
+- [[S_066]] Nautiloid plane shifts back to material Plane, believing to escape the Gith 
+-  [[S_072]] Plane shift initiated by the heroes, then rescued from the crash by the Emperor
 # Act 1
 
 - Nautiloid crashes, (20 Eleasis, 1492)

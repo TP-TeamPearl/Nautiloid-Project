@@ -3,6 +3,8 @@
 
 [[CI_02]] handles the synthetic and structural layers of systems where possible; [[CI_04]] handles the biological ones. This division means that many of the Nautiloid's most important systems are inherently shared responsibilities ([[L_42 Black Hall# FI_08 Cannon Maintenance Station|Cannon Maintenance Station]]).
 
+ + + Maintenance of illithid machinery in labs
+   Bound to [[S_033|S_033A]]
 # CI_02 — Active assessment
 
 Second pass: Receives flagged contacts but also has access to the underlying sensor information.

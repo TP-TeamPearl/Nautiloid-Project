@@ -2,7 +2,7 @@
 security: AH_03 (+ AI_02)
 ---
 ![[D_01 grid.jpg|181]]![[D_01 3D.jpg|180]]
-# L_07 Intake Chamber Intake Chamber 
+# L_07 Intake Chamber
 All abducted individuals are routed by default to this chamber upon arrival aboard the vessel. The chamber functions as a containment and staging area prior to disinfection and further processing.
 Disinfection protocols are semi-automated through systems controlled from [[L_18A Thrall Overseer's Office|L_18A]] and remain inactive unless explicitly engaged. 
 When the deck's resonance stone is active, direct supervision is minimal: a thrall provides shaving tools, and the captives, rendered docile, are expected to shave one another. Otherwise, an illithid must remain present to keep the captive subdued while the thrall shaves their head.

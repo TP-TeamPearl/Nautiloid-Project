@@ -12,10 +12,10 @@ The endings establish that apparent intimacy does not displace the transactional
 
 The truth: The romance scene and the Stelmane revelation are mutually exclusive routes, and the Emperor presents both as truth. 
 
->The Emperor: Did you like it - the truth? This was the alternative relationship we could have had.
->The Emperor: And when you saw what I truly am - you did not reject me. You enjoyed me.
+>The Emperor (intimidating: flash back of Stelmane mind controlled): Did you like it - the truth? This was the alternative relationship we could have had.
+>The Emperor (Intimating: sex with Tav in the Astral Plane): And when you saw what I truly am - you did not reject me. You enjoyed me.
 
-Aside from the *more neutral* option of leaving the final dream without pursuing either direction, the romance and Stelmane-revelation routes provoke opposing feelings about the Emperor and crystallise contrasting portrayals. They do not address the same audience: each offers a different kind of confirmation, matching what the Player came to find. 
+Aside from the *more neutral* option of leaving the final dream without pursuing either direction, the romance and Stelmane-revelation routes provoke opposing feelings about the Emperor and crystallise contrasting portrayals. They do not address the same audience: each offers a different kind of confirmation, matching what the Player and their Tav came to find. 
 
 The Stelmane revelation gives concrete information about the Emperor's methods and past conduct. The scene adds something substantial to the understanding of the character.
 The romance scene offers a different kind of confirmation and focus strictly on an emotional pay-off. 
@@ -44,15 +44,11 @@ For this reason, the Emperor's commitments remain subordinate to utility. As cir
 ## Confirmed shared ground with standard illithids
 
 - Vincke states that the Emperor has a lot of level of manipulation built into it.
-
 - Vincke explicitly insists that the Emperor is an _it_. 
   → *Its persuasive presentation (and partialism) does not change what it is.* 
-
 - Chrystal Ding states that the Emperor acts for **its own** survival and freedom and describes its attempts to influence the player as consistently self-serving.
-
 - Smith describes its decision-making as computational: it evaluates possible outcomes and chooses the one that makes the most sense to it—adding that the player is the option that makes the most sense to the Emperor through most of the game. 
   The Emperor's alliance is therefore contingent on the continued usefulness of that alliance to its own objectives.
-
 - The writers frame its response through survival, calculation, and alien affect rather than ordinary humanoid emotional behaviour.
 ## Most important in-game material
 
@@ -76,13 +72,9 @@ Early Access material is not treated as canon, but seductive Daisy is retained a
 ![[A3.120 Companions - Minsc#^minscDynaheir]]
 
 ![[Interview-BG3 8#^empy-alwaysBeen2]]
-
-
-
 # METHODS
 
 - **Signature Method:** The Emperor appears in dreams as a figure from the target's psyche whose authority they are predisposed to trust or obey.
-
 - Everything from [[Illithids - General principles]] applies to the Emperor.
 
 [[CI_00]] : Whether in knowledge, positioning, or interaction, the Emperor is particularly efficient to avoid situations where others operate on equal footing, ensuring it retains the ability to guide outcomes.
@@ -96,9 +88,9 @@ For this reason, requests are rare and occur under constraint, typically when it
 → The scenario itself is structured to make this possible. Whether we respect this pattern is open to discussion, depending on how much resistance or complication we want to introduce into the Emperor's plans.
 
 - Mental influence is instrumental and conditionally remarkably casual, rather than reserved for only for hostile coercion. 
-  It manipulates a crowd's motivations when Tav's words are insufficient ("Don't worry - I'll convince them"), wipes witnesses' memories as a practical solution ("I'll make sure they don't remember a thing"), and can enter Tav's mind to verify information independently when it knows Tav has already been acquired. Adding the KotS customers, and the 'contacts' mentioned in letter [D].
+  It manipulates a crowd's motivations when Tav's words are insufficient ("Don't worry - I'll convince them"), wipes witnesses' memories as a practical solution ("I'll make sure they don't remember a thing"), and can enter Tav's mind to verify information independently when it knows Tav has already been acquired. Adding the KotS customers, and the 'contacts' mentioned in letter [D] under its psionic influence.
 
-- Defaults to persuasion and cultivated cooperation rather than overt control. It remains unclear whether this reflects preference, practical necessity (as a renegade, it may lack access to the colony's methods of enthrallment), or restraint—whether due to its catastrophic failure with Stelmane or the need to keep events unpredictable enough to outmanoeuvre the Elder Brain. When challenged, it nevertheless contrasts its more "finessed" methods with direct domination: "This was the alternative relationship we could have had." ([Go To](<Lore Gortash#^empy-plot0>), [Go To](<A3.175 Assimilation.md#^illithid-cog0>))
+- Defaults to persuasion and cultivated cooperation rather than overt control. It remains unclear whether this reflects preference, practical necessity (as a renegade, it may lack access to the colony's methods of enthrallment), or restraint—whether due to its catastrophic failure with Stelmane or the need to keep events unpredictable enough to outmanoeuvre the elder brain. When challenged, it nevertheless contrasts its more "finessed" methods with direct domination: "This was the alternative relationship we could have had." ([Go To](<Lore Gortash#^empy-plot0>), [Go To](<A3.175 Assimilation.md#^illithid-cog0>))
   → Avoid empty bluffs! The Emperor must have the means to act and a reason—not necessarily known to the other characters—not to have acted already. For example, in-game, it secretly possesses a Supreme Tadpole that could force ceremorphosis regardless if the ATT is destroyed.
 ## Communication and presentation
 
@@ -112,7 +104,7 @@ For this reason, requests are rare and occur under constraint, typically when it
   Emotional or intimate phrasing are deployed with precision—measured tone, or selective vulnerability—but these moments remain controlled and ambiguous. ("You have become… important to me.")
 
 - Low-cost emotional support
-  When unsure what to say, validate the target's feelings or offer reassurance at no cost to yourself. See [Karlach solo Pier](<Act3.180 End Pier - Claude.md##### SO0.N.K — and Karlach>) and [partial Ceremorph compliment](<Act3.080 Last Dream.md#^platCom>)
+  FIC: When unsure what to say, validate the target's feelings or offer reassurance at no cost to yourself. See [Karlach solo Pier](<Act3.180 End Pier - Claude.md##### SO0.N.K — and Karlach>) and [partial Ceremorph compliment](<Act3.080 Last Dream.md#^platCom>)
 
 - Personal disclosure is selective and non-critical.
   When it shares seemingly personal details, they do not expose vulnerability or alter the balance of control. Such disclosures function as social tools rather than genuine openness.
@@ -126,7 +118,7 @@ The Emperor deliberately cultivates emotional and psychological closeness as par
 
 The encounter is later invoked as emotional leverage when the avatar questions the Emperor's intentions or rejects its proposed course of action, including the assimilation of Orpheus. This supports reading intimacy as one component of a deliberate grooming strategy, intended to secure cooperation, encourage transformation and discourage defection.
 
-This does not require concluding that the Emperor experiences no genuine pleasure, affection or attachment. The relevant distinction is that any such feelings coexist with a calculated effort to influence the avatar. Emotional sincerity does not make the relationship reciprocal, nor does it remove the instrumental purpose of the intimacy.
+This does not require concluding that the Emperor experiences no genuine pleasure, affection or attachment. The relevant distinction is that any such feelings coexist with a calculated effort to influence Tav. Emotional sincerity does not make the relationship reciprocal, nor does it remove the instrumental purpose of the intimacy.
 ### Performed ignorance and surprise
 
 - The Moonrise implementation presents the Emperor as discovering information that later revelations establish it already possessed.
@@ -135,13 +127,13 @@ Part of information management consists to occasionally performs surprise or dis
 → *It's for narrative reasons. There's little reason to resort to it here, but it could serve as a form of canon-compliant lie for the character if needed.*
 # Preferred approach with the human crew
 
-- Our Emperor is less able to prevent questions, but it will continue to deflect them and deny others useful leverage. It may also simply refuse to answer if the interlocutor's rank is too low to warrant a response.
+- FIC: Our Emperor is less able to prevent questions, but it will continue to deflect them and deny others useful leverage. It may also simply refuse to answer if the interlocutor's rank is too low to warrant a response.
 
 - It solicits trust without ever entering this reciprocal economy. 
 
 - Alignment remains the ultimate goal: a stable, sustainable, and attainable state. 
-  If enthrallment is not possible, it seeks compliance, then alignment, and ultimately compatibility (the target becoming an illithid) as the highest form of partnership.
-  *Alignment removes resistance and the need to negotiate, but it does not create intimacy or privilege.*
+  If enthrallment is not possible, it seeks compliance, then alignment (CANON: and ultimately compatibility with Tav becoming an illithid) as the highest form of partnership.
+  *Alignment removes resistance and the need to negotiate, but it does not create intimacy or privilege.* (CANON: An illithid Tav has the privilege of plotting closely with it, provided they have embraced their illithid nature; optional previous intimacy receives no further attention anyway.)
 
 - Default tone: diplomatic.
   After any escalation, return to diplomacy at the next opportunity. 
@@ -154,13 +146,13 @@ Part of information management consists to occasionally performs surprise or dis
 In-game, the Emperor has employed different forms of emotional and relational influence. These range from aggressive seduction from E.A. "tantalizing touch", to a romantic slow burn "Beauty and the Beast" dynamic with group leaders. A paternal or mentor-like tone accumulates alongside these approaches, with little attempt to reconcile their contradictions.
 → To reflect this in the fic, consider revealing these approaches one by one, like pulling ribbons at a fairground stall, then refining the chosen strategy when something proves effective. Discuss the approach with the writers responsible for the characters involved. This avoids making the Emperor seem omniscient while keeping it difficult to read.
 
-- It Refers to closeness / shared intimacy only while pressuring the target to gain compliance. 
+- It refers to closeness / shared intimacy only while pressuring the target to gain compliance. 
   → Otherwise, leave the subject merely unmentioned. [Go To](<RomanceTAG.md# Tag>)
 
 - Expressing disappointment to prompt reconsideration 
   The Emperor may express disappointment to make a target reconsider its position and realign with it.
   Characters who respond to the emotional bait may be rewarded with verbal reassurance, but only in ways that cost the Emperor nothing in commitment or actual behavioural change. It can make them feel special without promising anything tangible: "I am glad you are not most people." 
-  → *Other variations could include "Most people are too short-sighted. You are not." With a resistant target, it may instead express disappointment to challenge their self-image: "I am disappointed to hear that." + "I thought you understood" or "I thought you had the strength to do what is necessary." + "I was wrong about you."* 
+  → *Other variations could include "Most people are too short-sighted. You are not." With a resistant target, it may instead express disappointment to challenge their self-image: "I am disappointed to hear that." + "FIC: I thought you understood" or "FIC: I thought you had the strength to do what is necessary." + "FIC: I was wrong about you."* 
   The balance is to maintain emotional distance while making the target feel personally recognised, valued, or challenged. Refer to the Creche and the House of Hope (HoH) for relevant examples of its methods.
 ### Expression of emotions with specific targets
 
@@ -177,21 +169,21 @@ Past should surface mostly through subtext: references to the sea, former voyage
 
 - The scene carries what the Emperor does not state.
   The scene itself also shapes the player's perception, guiding their interpretation in ways that align with the Emperor's intentions without ever binding it to those claims. These impressions are neither verifiable nor actionable (like bond and trust).
-  → If you need to convey intimacy or something especially intense, use a line in the vein of the narrator's "you know it feels the same way"or Withers: "Thy mind flayer and thee did grow rather attached." [Go To](<Cut - content.md>)
-
+  → If you need to convey intimacy or something especially intense, use a line in the vein of the narrator's "you know it feels the same way" or Withers: "UNUSED GAME FILE: Thy mind flayer and thee did grow rather attached." [Go To](<Cut - content.md>)
 # Emotions
 
 - Emotion is consistently subordinated to strategic priorities. 
   When it aligns with purpose, it becomes a tool; when it does not, it is contained and allowed to pass. 
   → A strategic purpose does not make an emotion false: a feeling cannot be retroactively invalidated simply because it is later used as leverage.
 
-- It experiences the loss of (some of the) people who have become significant within its world.
+- It experiences the loss of (some of the) people who have become significant within its world. Known figures: Ansur and Belynne Stelmane.
 
 - Incompetence triggers irritation.
   Irritated reactions are triggered by its allies' inefficiency, whether due to a lack of determination, repeated mistakes, or an inability to act rationally in accordance with its schemes.
 
 - Intimidation.
-  Exposure and loss of control are the only threats. Alliances, betrayal, and domination are interchangeable tools within the same calculus.
+  Exposure and loss of control seems to be the only threats triggering intimidation. 
+  Alliances, betrayal, and domination are merely interchangeable tools within the same calculus.
 
 - Fear, never terror.
   When Smith describes the Emperor as terrified, Vincke explicitly rejects that description as too strong for the character's emotional range. 

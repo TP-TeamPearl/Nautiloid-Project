@@ -1,5 +1,5 @@
 
-They tend to conceal their purpose—especially to the human crew, whether by fatigue to try explaining them things out of their reach anyway or by interest, they may also leave another character to reach a convenient conclusion. 
+FIC: They tend to conceal their purpose—especially to the human crew, whether by fatigue to try explaining them things out of their reach anyway or by interest, they may also leave another character to reach a convenient conclusion. 
 
 ![[Mindset## UNHUMAN]]
 # Relationship development with the human crew
@@ -19,25 +19,26 @@ Within a colony, its beliefs are reinforced by illithid culture, collective know
 [[CI_00]] : Methods change; priorities remain. Tav does not make the Emperor undergo personal or moral growth simply through companionship, neither our crew.
 ### What they think about human tech
 
-Illithids should not be impressed by human engineering simply because it is clever, they should see human engineering as incomplete (without the bio and psi) and frequently burdened by unnecessary approximation.
+FIC: Illithids should not be impressed by human engineering simply because it is clever, they should see human engineering as incomplete (without the bio and psi) and frequently burdened by unnecessary approximation.
 ## Nudity
 
-- Illithids do not inherently share humanoid shame around nudity, bodily exposure, or physical vulnerability; their reactions should not human social conventions.
+- Illithids do not inherently share humanoid shame around nudity, bodily exposure, or physical vulnerability; their reactions should not echo human social conventions.
 
 Illithid colonies treat humanoid bodies as resources, and the remains of the dead become part of the colony's environment. Against this background, nudity alone is unlikely to carry the social or moral significance it does for humans, particularly when the exposed individual belongs to an inferior species. Cleanliness and "good physical condition" distinguish the crew from the colony's thralls.
 
-[[CI_00]] : Do not portray the Emperor as shy about nudity or bodily exposure, but do not have it casually impose the colony's treatment of thralls onto CH_ it seeks to influence emotionally.
-# Efficiency and risk minimisation
+-> As in-game: Do not portray the Emperor as shy about nudity or bodily exposure, but do not have it casually impose the colony's treatment of thralls onto CH_ it seeks to influence emotionally.
+# Efficiency and risk minimization
 
 - Illithids tend to consistently favors the method that achieves their objective with the highest efficiency and the lowest risk of backlash.
 
 [[CI_00]] : To prevent it from committing actions that would be interpreted as "evil", you'll have to introduce constraints for it to resort softer means to reach its goal, proceeds on unknown information or reasonable course of actions even if ruthless. 
-→ *Take the shift from E.A: in the release, Daisy cannot enter the heroes' mind anymore  to unlock their tadpole's powers directly, and must therefore rely on persuasion to encourage them to do so themselves.*
+→ *Take the shift from E.A: in the release, Daisy cannot enter the heroes' mind anymore to unlock their tadpole's powers directly, and must therefore rely on persuasion to encourage them to do so themselves.*
 # Knowledge is power
 
 - Illithids tend to maintain control by preserving asymmetry. 
 
-Illithids do not equate shared information with equal standing. Its expression depends likely on hierarchy, ambition, and individual Creed. Within a colony, knowledge can be pooled and action coordinated under the elder brain's authority. Aboard the nautiloid… ? DISCUSS!
+Illithids do not equate shared information with equal standing. Its expression depends likely on hierarchy, ambition, and individual Creed. Within a colony, knowledge can be pooled and action coordinated under the elder brain's authority. 
+	FIC: Aboard the nautiloid… ? DISCUSS!
 # Computational Reasoning
 
 - Surprise is rare and situational.
@@ -54,7 +55,7 @@ Illithids process multiple outcomes at once; disruption occurs only when multipl
 # Language: Adapting to Humanity
 
 **Unnatural:** Illithids have no natural voice. (Related to [Protocols](<Protocols### Illithid Specifics>))
-Illithids have no natural voice—their cognition is fundamentally psionic. A stable voice does not imply a stable human persona, and successful vocal presentation does not imply human identification.
+Their cognition is fundamentally psionic. A stable voice does not imply a stable human persona, and successful vocal presentation does not imply human identification.
 *A reminder that although the Emperor uses a single voice when revealed, this voice is a tailored projection based on efficiency, not an inherent part of its identity.*
 
 **Inefficient:** Communication through humanoid language requires the illithid to encode its thoughts into a sequential, culturally specific medium that is less efficient, less direct, and vulnerable to misinterpretation.

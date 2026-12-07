@@ -1,6 +1,7 @@
 Raise your disagreements in separate Markdown files and index them here to help contributors review and address them more easily.
 
 -  [Blue Apex Theory](<Blue Apex.md>)
+- [[P3-EmperorTimeline]]
 # Characters
 
 - Someone with **experience at sea** to give [[CH_01]] some credibility. A soldier who briefly served in the navy could work, or even someone who used to fish along the coast with their grandfather.

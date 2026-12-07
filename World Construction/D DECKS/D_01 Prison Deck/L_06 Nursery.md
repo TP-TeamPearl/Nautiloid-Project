@@ -41,3 +41,9 @@ the Emperor later appropriates one (exceptional) specimen for its own purposes.
 In its natural life cycle, the mind flayer is amphibious. Adults reproduce hermaphroditically only a few times, laying roughly a thousand eggs in a specially prepared briny pool. The eggs hatch after about a month. Tadpoles remain in the nursery for roughly ten years, feeding on a mixture of brain tissue and other organs. They grow to around three inches but remain only marginally more intelligent than animals.
 An elder brain dwells in the same pool and feeds on the tadpoles. Only a tiny fraction survive the decade, and these survivors are regarded as the strongest and most cunning specimens, earning the right to undergo ceremorphosis.
 
+## OI_14 Supreme Tadpole
+- Source: BG3
+So much power, a gateway to become a Mind Flayer.
+
+The Emperor: I have the means to evolve you. I took this one from the nautiloid. I have been nurturing it ever since - priming it for your use … this one is much more potent. 
+

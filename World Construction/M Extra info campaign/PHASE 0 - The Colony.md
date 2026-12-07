@@ -107,5 +107,4 @@ Disciple Z'rell: An eye accompanied him - it was destroyed shortly after he left
 Player: Talking of this relic makes you anxious - why is that?
 Disciple Z'rell: I am in awe of the power the relic must hold to be of such importance. General Thorm will not leave Moonrise without it. I don't get anxious - I get impatient. You have your mission.  
 Player: The relic is vital to Ketheric's plans - you should be giving me more support.
-Disciple Z'rell: Fine. Talk to the bugbear quartermaster - tell him he's to share my secret stash with you.
-^disap
+Disciple Z'rell: Fine. Talk to the bugbear quartermaster - tell him he's to share my secret stash with you. ^disap

@@ -13,34 +13,39 @@ You are absorbed in your work when a Banite suddenly approaches.
 The Banite steps closer. She is not openly hostile, but her movements are rigid. She seems distinctly uncomfortable this far below the surface… unless that discomfort comes from your presence. 
 She hands you a folded plan of the vessel.
 
-> Lagda Morel: This indicates your assigned [[L_14 L15 Unused rooms|room]] and [[L_55 and L_56 Vacant Workshop|office]]. You will board as soon as possible. There, you will receive a psionic tattoo granting your access authorizations and operational assignments. Your referent is [[CI_02|Sc… Ns'h…]] Another damn illithid. You will find it in [[L_57 Secretariat]], or it will find you once it senses your presence.
+> Lagda Morel: This indicates your assigned [[L_14 L15 Unused rooms|room]] and [[L_55 and L_56 Vacant Workshop|office]]. You will board as soon as possible. There, you will receive a psionic tattoo granting your access authorizations and operational assignments. Your referent is [[CI_02|Sc… Ns'h…]] Another damn mind flayer. You will find it in [[L_57 Secretariat]], or it will find you once it senses your presence.
 
 *This is basically to define your access areas, most likely restricting you to the rooms and decks you actually need, since your role aboard isn't considered critical by default (R4). From there, you'll eventually need to establish your objectives, regardless of whether you actually intend to stick to it.*
 
 She pauses, then retrieves another document from her satchel.
 
 > Lagda Morel: Colony [[Protocols]] remain in force aboard the vessel, with additional procedures specific to the mission. You will have time to read them. Make sure you do so before departure.
-> I also suggest that you meet the captain,[[ CH_00]], and collect whatever personal effects you intend to bring.
+> I also suggest that you meet the captain,[[ CH_00]], and collect whatever personal effects you intend to bring… 
+> The Banite officer responsible for intake at the depot beside the vessel will verify what you intend to bring aboard. Restricted items require appropriate authorization.
+
+*You may arrange an exemption, obtain authorization, or attempt to bring something aboard without declaring it. What your character can retain will depend on how you decide to handle the inspection.*
 
 She studies you for a few seconds, then opens her notebook and prepares to take notes.
 
 > Lagda Morel: Any exposure to transmissible pathogens that might present a contamination risk? The illithids are particularly persistent about these things… 
 > Anything else we should know?
 
-_Enter these details in your character profile, expectedly CH_xx [[Character Sheet]]. They are global information about your character and are not necessarily known to the crew._
+*Enter these details in your character profile, expectedly CH_xx . They are global information about your character and are not necessarily known to the crew.*
 
 She closes her notebook. Before leaving, she adds one final remark.
 
 > Lagda Morel: A last thing… You are no longer under Ketheric's guidance. From the moment your new functions take effect, you are the property of [[CH_09 Gortash|Lord Enver Gortash]].
 
-## QUESTS
+## Initial QUESTS
 
-- Meeting the Captain before the departure.
+- Boarding with personal material
+- Meeting the Captain before the departure. (Suggested: during [S_084A event](<S_084# S_084A>), create a new event and bond it to this one)
+- Getting a psionic tattoo
 
 # Entry_2: Gith Squad (Phase_3)
 
 - Prerequisite: SEC
 
 Create a gith squad and coordinate their incursion into the nautiloid. They may die or retreat, but not without putting up a tough fight and leaving behind sabotage and pervasive traps with major consequences.
-
+DISCUSS! Add Lae'zel
 # 

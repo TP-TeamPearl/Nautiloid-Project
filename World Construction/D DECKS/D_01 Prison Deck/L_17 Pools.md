@@ -13,9 +13,11 @@ Those pools are not treated exclusively as bathing facilities. They are used to 
 - [[L_17 Pools# PI_02 Oxygen Generator|Oxygen Generator]]
 
 ![[L_17.jpg|386]]
-to++ No better pic?
+GLYCER No better pic?
 # PI_02 Oxygen Generator
 
 - **Crisis:** Utilizes atmospheric molecules to passively generate oxygen, activating only during crises.
 # PI_16 Air Filtration Units
 Located at the back of the vessel [[L_17 Pools|L_17]], a quiet engine sanitizes the air and circulates it throughout both the fleshy walls and the vents. Remove impurities and contaminants from the air thanks to advanced filters capable of trapping particulate matter, microbes, and other pollutants.
+
+[Have a glance here maybe](<https://ntrs.nasa.gov/api/citations/20090029352/downloads/20090029352.pdf>)

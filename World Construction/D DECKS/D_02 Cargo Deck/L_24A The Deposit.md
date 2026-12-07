@@ -14,11 +14,3 @@ In preparation for the current mission, the human crew repurposed the Deposit ex
 Allows Illithids to transport themselves and their technology across vast distances, facilitating rapid travel and strategic deployment.
 - Status: broken.
 
-# OH_05 Elegant Robe
-
-**Elegant Robe** 
-*A draped robe made with lightweight fabric. Made for seduction rather than battle.* ^elegantrobe
-
-- Camp Clothing
-- Sold by the Facemaker's Boutique (Baldur's Gate)
-- (A Mellow Fruit-dyed version of this item is worn by the Dream Visitor during the [Act 2 Dream](<Act2.100 DREAM - Shadowlands.md>))

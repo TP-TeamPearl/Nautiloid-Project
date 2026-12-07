@@ -37,3 +37,9 @@ At the limits of its ability, it can establish a closed spherical psionic bounda
 *However, maintaining containment requires concentration, and sufficiently powerful detonations should overwhelm it.*
 ### Lights
 CI_05 can distort the path of light by manipulating the refractive properties of a medium, producing genuine optical distortions rather than mental illusions.
+-> That's totally cheated, it's a NO for me
+
+# Eldritch aura
+
+
+# 

@@ -69,6 +69,8 @@ Communication may take place over any available distance through appropriate psi
 > 
 > Y Gortash. imprinting an existing tattoo should be quick since in this fic there's a base schematic that is reused for each rank. So, if you want to explore that possibility, like knowing you're fucked if you're demoted to rank 5, you get rid of your arm to buy time before the next meeting with Gortash deciding your fate -> you absolutely need to hide the schematics.
 > /> There is no scenario where it would make sense but go ahead and enhance the printer [[L_57 Secretariat# PI_04 Psionic Circuitry Printer|PI_04 Psionic Circuitry Printer]]
+
+→ Tattoo on a dead arm?
 # Operational Assumptions
 
 - The nautiloid: Is a secondary support vessel, but it remains in a **heightened state of readiness while in transit**. A qualified crew member must therefore remain available to respond to threats, navigation problems, system failures, or changes in mission conditions. No scheduling arrangement may leave the vessel without an appropriately qualified responder.
@@ -90,6 +92,22 @@ When a telepathic probe is ordered, individuals implicated by the available evid
 
 Punishment is generally determined by Gortash at the next scheduled meeting, unless urgency requires an immediate decision through direct communication with the [Elder Brain Transceiver](<L_51 Elder Brain Transceiver Room# PI_11 Elder brain Transceiver >).
 
+# Prisoners
+
+**1. Capture, containment, and initial screening**
+The prisoners are disarmed, kept alive and medically stable (check for obvious injuries or unusual abilities). Prisoners are placed in slumber before examination. CI_04 conduct a limited mind probe to establish identity, affiliations, immediate threats and possible intelligence value.
+
+The illithids report the capture to Gortash as soon as practical. They do not need to know everything about the prisoners before doing so.
+
+**2. Classification and disposition**
+
+- **Persons of interest:** Individuals with political, military or strategic value. The illithids stop after the initial screening, preserve their physical and mental condition, and await Gortash's instructions. They might later be released, exchanged, used as leverage or retained for interrogation. If they are to be returned to their former lives, discretion matters: no unnecessary injury, obvious alterations or conspicuous signs of captivity.
+
+- **Potentially useful subjects:** Individuals whose information or abilities might be of interest, but whose importance is not yet established. They are kept alive and secured for transfer to Moonrise, where Gortash can decide whether further interrogation or experimentation is worthwhile.
+
+- **No apparent value:** Gortash may grant the illithids discretion over their disposal or use. They might become experimental subjects, be subjected to further interrogation, or simply be considered expendable. The exact permission should depend on his standing orders.
+
+All prisoners designated for elongated retention received a psionic tattoo. 
 # Schedule  - Protocol
 Schedules are deliberately staggered. Although the vessel travels through relatively secure corridors, it remains on alert. [[L_57 Secretariat# PI_01Clocquartz|Clocquartz]] crew allocation therefore ensures that at least one qualified crew member is awake and ready to respond at all times.
 ## Record Everything - Protocol
@@ -115,7 +133,7 @@ Cannot think "defy the Chosen", but can create conditions where others act usefu
 
 - **Illithids can:** form preferences, pursue efficient methods, hide minor data, build small influence webs within allowed boundaries. Their emotional range is intact.
 - **Illithids cannot:** form oppositional goals toward the Chosen, but can pursue local efficiencies, risk-reduction, or continuity behaviors that generate downstream conflict.
-# Illithids: Distance and control level
+# Illithids - Distance and control level
 
 - The important distinction for illithids is between accepting the reality of human authority and accepting its legitimacy. 
 
@@ -170,5 +188,3 @@ Also: too weak to pull under control arriving mind flayers, but enough to mainta
 ![[Companions - Minthara#^absoldag]]
 
 
--> someone steal an arm from a dead subject, tatoo it with rank 1, then hide it
--> it's psionic so if you don't want it detected, then you have to hide it where there's already high concentration of psionic flesh tissues
